@@ -1,0 +1,9 @@
+location_id,name,lat,lon,region
+aroostook_me,"Aroostook County, ME",46.7000,-68.3000,northeast
+waushara_wi,"Waushara County, WI",44.0700,-89.2500,midwest
+bingham_id,"Bingham County, ID",43.2000,-112.4500,mountain_west
+palm_beach_fl,"Palm Beach County, FL",26.7000,-80.4000,southeast
+monterey_ca,"Monterey County, CA",36.6000,-121.6500,west_coast
+lancaster_pa,"Lancaster County, PA",40.0400,-76.3000,mid_atlantic
+grand_forks_nd,"Grand Forks County, ND",47.9000,-97.1000,northern_plains
+yakima_wa,"Yakima County, WA",46.6000,-120.5000,pacific_northwest_arid
