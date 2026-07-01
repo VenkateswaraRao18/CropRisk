@@ -315,14 +315,19 @@ Do these in sequence; each ends green (`ruff` + `pytest` pass) before the next.
 
 ## 12. Definition of done (maps 1:1 to the resume bullet)
 
-- [ ] Daily-weather → risk pipeline runs end-to-end from the CLI. *(claim 1)*
-- [ ] GDD, estimated leaf-wetness hours, and consecutive-humidity-spell features exist and are tested. *(claim 2)*
-- [ ] `TimeSeriesSplit` used; `test_no_leakage.py` passes; spatial holdout reported. *(claim 3)*
-- [ ] MAPIE conformal intervals with reported empirical coverage. *(claim 4)*
-- [ ] Metrics computed against **real** curated USABlight-derived outbreaks; ML beats the favorability baseline. *(claim 5)*
-- [ ] Risk-timeline and outbreak-map figures committed to `reports/figures/`. *(claim 6)*
-- [ ] `model_card.md` documents data sources, the leaf-wetness/Smith-period approximations, the "no report = negative" assumption, and headline metrics.
-- [ ] README quickstart reproduces results from a clean clone.
+- [x] Daily-weather → risk pipeline runs end-to-end from the CLI. *(claim 1)*
+- [x] GDD, estimated leaf-wetness hours, and consecutive-humidity-spell features exist and are tested. *(claim 2)*
+- [x] `TimeSeriesSplit` used; `test_no_leakage.py` passes; spatial holdout reported. *(claim 3)*
+- [x] MAPIE conformal intervals with reported empirical coverage (88.9% vs. 90% target). *(claim 4)*
+- [ ] Metrics computed against **real** curated USABlight-derived outbreaks; ML beats the favorability baseline. *(claim 5 — NOT YET TRUE: `data/external/outbreaks.csv` is still synthetic placeholder data, see `data/external/SYNTHETIC_DATA_NOTICE.md`. On the synthetic set, logistic regression beats both the baseline and LightGBM on PR-AUC; LightGBM has the best calibration. Re-run `croprisk evaluate` once real labels land.)*
+- [x] Risk-timeline and outbreak-map figures committed to `reports/figures/`. *(claim 6)*
+- [x] `model_card.md` documents data sources, the leaf-wetness/Smith-period approximations, the "no report = negative" assumption, and headline metrics.
+- [x] README quickstart reproduces results from a clean clone (verified via a fresh `git clone` + `uv sync` + full `fetch→build→train→evaluate→report` run).
+- [x] Streamlit demo (`streamlit_app/app.py`) deployed-ready: committed `data/processed/features.parquet`, `requirements.txt`, `.streamlit/config.toml`.
+
+**Only remaining gap before the resume bullet is fully true: replace the
+synthetic outbreak labels with real hand-curated USABlight data (section
+4.2) and re-run `croprisk evaluate`/`report`.**
 
 ---
 

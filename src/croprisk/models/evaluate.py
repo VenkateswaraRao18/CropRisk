@@ -94,9 +94,7 @@ def _mean_std(dicts: list[dict], key: str) -> tuple[float, float]:
     return float(np.mean(values)), float(np.std(values))
 
 
-def time_series_cv(
-    df: pd.DataFrame, model_name: str, n_splits: int = 5
-) -> dict:
+def time_series_cv(df: pd.DataFrame, model_name: str, n_splits: int = 5) -> dict:
     df = df.sort_index()
     feature_columns = get_feature_columns(df)
     X = to_feature_matrix(df, feature_columns)
