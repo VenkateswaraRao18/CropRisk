@@ -440,5 +440,13 @@
       "pr_auc_mean": 0.2088938051766391,
       "pr_auc_std": 0.09731371187342695
     }
+  },
+  "conformal": {
+    "train_season": 2021,
+    "calib_season": 2022,
+    "test_season": 2023,
+    "target_coverage": 0.9,
+    "empirical_coverage": 0.889018691588785,
+    "n_test": 1712
   }
 }
