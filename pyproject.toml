@@ -1,0 +1,48 @@
+[project]
+name = "croprisk"
+version = "0.1.0"
+description = "Weather-driven late-blight infection risk forecaster for potato/tomato, validated against real USABlight outbreak reports."
+authors = [
+    { name = "venkateswararao18", email = "mrjvenky18@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.4.2",
+    "folium>=0.20.0",
+    "geopandas>=1.1.4",
+    "lightgbm>=4.6.0",
+    "mapie>=1.4.1",
+    "matplotlib>=3.11.0",
+    "numpy>=2.5.0",
+    "pandas>=3.0.3",
+    "plotly>=6.8.0",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.14.2",
+    "pyogrio>=0.13.0",
+    "requests>=2.34.2",
+    "scikit-learn>=1.9.0",
+    "streamlit>=1.58.0",
+]
+
+[project.scripts]
+croprisk = "croprisk.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.11.16,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.15.20",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
