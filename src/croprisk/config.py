@@ -21,6 +21,7 @@ class Settings(BaseSettings):
     processed_dir: Path = REPO_ROOT / "data" / "processed"
     reports_dir: Path = REPO_ROOT / "reports"
     figures_dir: Path = REPO_ROOT / "reports" / "figures"
+    models_dir: Path = REPO_ROOT / "models"
 
     outbreaks_csv: Path = REPO_ROOT / "data" / "external" / "outbreaks.csv"
     locations_csv: Path = REPO_ROOT / "data" / "external" / "locations.csv"

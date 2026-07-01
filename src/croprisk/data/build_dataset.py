@@ -18,9 +18,7 @@ from croprisk.logging_config import get_logger
 logger = get_logger(__name__)
 
 
-def _label_within_horizon(
-    dates: pd.DatetimeIndex, outbreak_dates: set, horizon: int
-) -> np.ndarray:
+def _label_within_horizon(dates: pd.DatetimeIndex, outbreak_dates: set, horizon: int) -> np.ndarray:
     label = np.zeros(len(dates), dtype=int)
     date_to_idx = {d: i for i, d in enumerate(dates)}
     for outbreak_date in outbreak_dates:
