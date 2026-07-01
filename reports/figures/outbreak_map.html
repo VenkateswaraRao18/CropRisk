@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_6a3cf54b0641205f14dcab829de379ea {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_6a3cf54b0641205f14dcab829de379ea" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_6a3cf54b0641205f14dcab829de379ea = L.map(
+                "map_6a3cf54b0641205f14dcab829de379ea",
+                {
+                    center: [41.47625, -95.74375],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_c73b3bf4f469386e453c7c21adb9cb49 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c73b3bf4f469386e453c7c21adb9cb49.addTo(map_6a3cf54b0641205f14dcab829de379ea);
+        
+    
+            var circle_marker_43df95fa2b2936aeb129b16bac2b212f = L.circleMarker(
+                [46.7, -68.3],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#5da100", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.675113636174416, "stroke": true, "weight": 3}
+            ).addTo(map_6a3cf54b0641205f14dcab829de379ea);
+        
+    
+        var popup_46c357af31f0dfa53c956d9a4397b6d2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1916b96343cf3c45ad1a52934a72c960 = $(`<div id="html_1916b96343cf3c45ad1a52934a72c960" style="width: 100.0%; height: 100.0%;">Aroostook County, ME<br>Peak risk: 0.37<br>Reported outbreak-days (test season): 56</div>`)[0];
+                popup_46c357af31f0dfa53c956d9a4397b6d2.setContent(html_1916b96343cf3c45ad1a52934a72c960);
+            
+        
+
+        circle_marker_43df95fa2b2936aeb129b16bac2b212f.bindPopup(popup_46c357af31f0dfa53c956d9a4397b6d2)
+        ;
+
+        
+    
+    
+            var circle_marker_7997b6c608a1153e9191d59ad145d06a = L.circleMarker(
+                [44.07, -89.25],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#55a900", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.35287281816532, "stroke": true, "weight": 3}
+            ).addTo(map_6a3cf54b0641205f14dcab829de379ea);
+        
+    
+        var popup_4325481ac745e8cfb25541452b36c537 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_da1dee2852395e01752e26b1272eef70 = $(`<div id="html_da1dee2852395e01752e26b1272eef70" style="width: 100.0%; height: 100.0%;">Waushara County, WI<br>Peak risk: 0.34<br>Reported outbreak-days (test season): 42</div>`)[0];
+                popup_4325481ac745e8cfb25541452b36c537.setContent(html_da1dee2852395e01752e26b1272eef70);
+            
+        
+
+        circle_marker_7997b6c608a1153e9191d59ad145d06a.bindPopup(popup_4325481ac745e8cfb25541452b36c537)
+        ;
+
+        
+    
+    
+            var circle_marker_438b397123d4a938ee0fac8739821111 = L.circleMarker(
+                [43.2, -112.45],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1ce200", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.116108583164554, "stroke": true, "weight": 3}
+            ).addTo(map_6a3cf54b0641205f14dcab829de379ea);
+        
+    
+        var popup_e1a8e536b95289044a5d927150462f7d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_61d936c59050cbe71601bb0cddeda108 = $(`<div id="html_61d936c59050cbe71601bb0cddeda108" style="width: 100.0%; height: 100.0%;">Bingham County, ID<br>Peak risk: 0.11<br>Reported outbreak-days (test season): 14</div>`)[0];
+                popup_e1a8e536b95289044a5d927150462f7d.setContent(html_61d936c59050cbe71601bb0cddeda108);
+            
+        
+
+        circle_marker_438b397123d4a938ee0fac8739821111.bindPopup(popup_e1a8e536b95289044a5d927150462f7d)
+        ;
+
+        
+    
+    
+            var circle_marker_1c518cf5c485e60ec383d4447414530b = L.circleMarker(
+                [26.7, -80.4],
+                {"bubblingMouseEvents": true, "color": "#42bc00", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#42bc00", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.618522091426804, "stroke": true, "weight": 3}
+            ).addTo(map_6a3cf54b0641205f14dcab829de379ea);
+        
+    
+        var popup_707f3272a57783461551940a0d1840f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ae36fff35e361fd85578bac3fd7f40bb = $(`<div id="html_ae36fff35e361fd85578bac3fd7f40bb" style="width: 100.0%; height: 100.0%;">Palm Beach County, FL<br>Peak risk: 0.26<br>Reported outbreak-days (test season): 0</div>`)[0];
+                popup_707f3272a57783461551940a0d1840f5.setContent(html_ae36fff35e361fd85578bac3fd7f40bb);
+            
+        
+
+        circle_marker_1c518cf5c485e60ec383d4447414530b.bindPopup(popup_707f3272a57783461551940a0d1840f5)
+        ;
+
+        
+    
+    
+            var circle_marker_359c130a9326293e00a2fa006ea30923 = L.circleMarker(
+                [36.6, -121.65],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#48b600", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.828253248720086, "stroke": true, "weight": 3}
+            ).addTo(map_6a3cf54b0641205f14dcab829de379ea);
+        
+    
+        var popup_cc0d8c936b909fdb387146a881ab0ced = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2ace14b474a672dcfe08647c4b123c64 = $(`<div id="html_2ace14b474a672dcfe08647c4b123c64" style="width: 100.0%; height: 100.0%;">Monterey County, CA<br>Peak risk: 0.28<br>Reported outbreak-days (test season): 49</div>`)[0];
+                popup_cc0d8c936b909fdb387146a881ab0ced.setContent(html_2ace14b474a672dcfe08647c4b123c64);
+            
+        
+
+        circle_marker_359c130a9326293e00a2fa006ea30923.bindPopup(popup_cc0d8c936b909fdb387146a881ab0ced)
+        ;
+
+        
+    
+    
+            var circle_marker_7cce68bd63c39fdeaf339d508a75749c = L.circleMarker(
+                [40.04, -76.3],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#54aa00", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.314330875048709, "stroke": true, "weight": 3}
+            ).addTo(map_6a3cf54b0641205f14dcab829de379ea);
+        
+    
+        var popup_18d851625025ca0752d924a1446267a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fe97348416eff717d4f89dcdfde91ed4 = $(`<div id="html_fe97348416eff717d4f89dcdfde91ed4" style="width: 100.0%; height: 100.0%;">Lancaster County, PA<br>Peak risk: 0.33<br>Reported outbreak-days (test season): 28</div>`)[0];
+                popup_18d851625025ca0752d924a1446267a4.setContent(html_fe97348416eff717d4f89dcdfde91ed4);
+            
+        
+
+        circle_marker_7cce68bd63c39fdeaf339d508a75749c.bindPopup(popup_18d851625025ca0752d924a1446267a4)
+        ;
+
+        
+    
+    
+            var circle_marker_69962d4d24191759fd4bc99c4bd3e3e9 = L.circleMarker(
+                [47.9, -97.1],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#44ba00", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.668180917237665, "stroke": true, "weight": 3}
+            ).addTo(map_6a3cf54b0641205f14dcab829de379ea);
+        
+    
+        var popup_8fee10c2ccc365b9c618c9b2a1124105 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_227a86ec18e52f116f2d4b57b96c1207 = $(`<div id="html_227a86ec18e52f116f2d4b57b96c1207" style="width: 100.0%; height: 100.0%;">Grand Forks County, ND<br>Peak risk: 0.27<br>Reported outbreak-days (test season): 7</div>`)[0];
+                popup_8fee10c2ccc365b9c618c9b2a1124105.setContent(html_227a86ec18e52f116f2d4b57b96c1207);
+            
+        
+
+        circle_marker_69962d4d24191759fd4bc99c4bd3e3e9.bindPopup(popup_8fee10c2ccc365b9c618c9b2a1124105)
+        ;
+
+        
+    
+    
+            var circle_marker_b2f73b3994845f8eb09a5010472b27ee = L.circleMarker(
+                [46.6, -120.5],
+                {"bubblingMouseEvents": true, "color": "#1de100", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1de100", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.157247208139035, "stroke": true, "weight": 3}
+            ).addTo(map_6a3cf54b0641205f14dcab829de379ea);
+        
+    
+        var popup_52bd466e76265ede3214b10c6862cd69 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ae4fafaee4a77ac2a51c282158a4489 = $(`<div id="html_9ae4fafaee4a77ac2a51c282158a4489" style="width: 100.0%; height: 100.0%;">Yakima County, WA<br>Peak risk: 0.12<br>Reported outbreak-days (test season): 0</div>`)[0];
+                popup_52bd466e76265ede3214b10c6862cd69.setContent(html_9ae4fafaee4a77ac2a51c282158a4489);
+            
+        
+
+        circle_marker_b2f73b3994845f8eb09a5010472b27ee.bindPopup(popup_52bd466e76265ede3214b10c6862cd69)
+        ;
+
+        
+    
+</script>
+</html>

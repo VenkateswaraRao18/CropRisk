@@ -11,7 +11,4 @@ data/interim/
 data/processed/
 models/
 
-reports/figures/*
-!reports/figures/.gitkeep
-
 .env
